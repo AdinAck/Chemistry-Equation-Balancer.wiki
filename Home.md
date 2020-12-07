@@ -45,7 +45,7 @@ So we want to find a vector that follows the line like this:
 ![](https://github.com/AdinAck/Wiki-Images/blob/main/CHEB/planes%20with%20vector.png?raw=true)
 How can we find this vector? By calculating the **nullspace** of the matrix.
 
-Luckily for me, sympy has a handy ```.nullspace()``` method which outputs the components of the n-dimensional nullspace vector.
+Luckily for me, sympy has a handy ```.nullspace()``` method which outputs the components of the nullspace vector.
 
 This outputs ```[4, 1, 2]``` which are the correct coefficients for our equation.
 
