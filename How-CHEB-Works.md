@@ -16,20 +16,28 @@ CHEB then creates the following equations:
 x = 2z
 y = z
 ```
-Now that we have our system of equations, we can graph them.
 It makes these equations for each element on the left side of the equation.
 
 It gets the numbers from the quantity of each element being multiplied by each coefficient.
 
 So ```x = 2z``` comes from the fact that ```x``` is being multiplied to only 1 ```H``` while ```z``` is being multiplied to 2 ```H```'s, hence ```x = 2z```.
 
+CHEB rewrites the equations like this:
+```
+x - 2z = 0
+y - z = 0
+```
+Which are represented as a matrix like this:
+```
+[[1, 0, -2],
+ [0, 1, -1]]
+```
+Now that we have our system of equations, we can graph them.
 Since these equations are linear, they make planes in a 3D coordinate system.
-
-Let's graph them.
 ![](https://github.com/AdinAck/Wiki-Images/blob/main/CHEB/planes%20no%20vector.png?raw=true)
 Now typically when given a set of linear equations, the first thing you would think of is to use a matrix to find the solution.
 
-But as we can see from this graph... there are infinite solutions. Of course, we could have known that had we calculated the determinant of our matrix, and realized that it was 0.
+But as we can see from this graph... there are infinitely many solutions. Of course, we could have known that had we calculated the determinant of our matrix, and realized that it was 0.
 
 But this graph can tell us something, look at the line that is created by the intersection of the planes.
 
