@@ -1,0 +1,28 @@
+# Fundementals
+CHEB will create a matrix representing a system of equations from the balancing equation.
+
+For example:
+
+Given the equation
+```
+H + O => H2O
+```
+We can represent the coefficients as letters like so:
+```
+xH + yO => zH2O
+```
+CHEB then creates the following equations:
+```
+x = 2z
+y = z
+```
+Now that we have our system of equations, we can graph them.
+It makes these equations for each element on the left side of the equation.
+
+It gets the numbers from the quantity of each element being multiplied by each coefficient.
+
+So ```x = 2z``` comes from the fact that ```x``` is being multiplied to only 1 ```H``` while ```z``` is being multiplied to 2 ```H```'s, hence ```x = 2z```.
+
+Since these equations are linear, they make planes in a 3D coordinate system.
+
+Let's graph them.
