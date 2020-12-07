@@ -35,7 +35,7 @@ Which are represented as a matrix like this:
 Now that we have our system of equations, we can graph them.
 Since these equations are linear, they make planes in a 3D coordinate system.
 ![](https://github.com/AdinAck/Wiki-Images/blob/main/CHEB/planes%20no%20vector.png?raw=true)
-Now typically when given a set of linear equations, the first thing you would think of is to use a matrix to find the solution.
+Now typically when given a set of linear equations, the first thing you would think of is to use the matrix to find the solution.
 
 But as we can see from this graph... there are infinitely many solutions. Of course, we could have known that had we calculated the determinant of our matrix, and realized that it was 0.
 
