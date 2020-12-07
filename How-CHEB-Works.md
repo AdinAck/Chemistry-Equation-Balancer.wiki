@@ -26,3 +26,19 @@ So ```x = 2z``` comes from the fact that ```x``` is being multiplied to only 1 `
 Since these equations are linear, they make planes in a 3D coordinate system.
 
 Let's graph them.
+![](https://github.com/AdinAck/Wiki-Images/blob/main/CHEB/planes%20no%20vector.png?raw=true)
+Now typically when given a set of linear equations, the first thing you would think of is to use a matrix to find the solution.
+
+But as we can see from this graph... there are infinite solutions. Of course, we could have known that had we calculated the determinant of our matrix, and realized that it was 0.
+
+But this graph can tell us something, look at the line that is created by the intersection of the planes.
+
+What does that line represent?
+
+Well as it turns out, that line represents the proportions of our coefficients in the balancing equation, which is exactly what we want to know.
+
+So we want to find a vector that follows the line like this:
+![](https://github.com/AdinAck/Wiki-Images/blob/main/CHEB/planes%20with%20vector.png?raw=true)
+How can we find this vector? By calculating the **nullspace** of the matrix.
+
+Luckily for me, sympy as a handy ```.nullspace()``` method which I used :)
