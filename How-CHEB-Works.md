@@ -5,16 +5,16 @@ For example:
 
 Given the equation
 ```
-H + O => H2O
+H + O2 => H2O
 ```
 We can represent the coefficients as letters like so:
 ```
-xH + yO => zH2O
+xH + yO2 => zH2O
 ```
 CHEB then creates the following equations:
 ```
 x = 2z
-y = z
+2y = z
 ```
 It makes these equations for each element on the left side of the equation.
 
@@ -25,12 +25,12 @@ So ```x = 2z``` comes from the fact that ```x``` is being multiplied to only 1 `
 CHEB rewrites the equations like this:
 ```
 x - 2z = 0
-y - z = 0
+2y - z = 0
 ```
 Which are represented as a matrix like this:
 ```
 [[1, 0, -2],
- [0, 1, -1]]
+ [0, 2, -1]]
 ```
 Now that we have our system of equations, we can graph them.
 Since these equations are linear, they make planes in a 3D coordinate system.
@@ -51,6 +51,6 @@ How can we find this vector? By calculating the **nullspace** of the matrix.
 
 Luckily for me, sympy has a handy ```.nullspace()``` method which outputs the components of the n-dimensional nullspace vector.
 
-This outputs ```[2, 1, 1]``` which are the correct coefficients for our equation.
+This outputs ```[4, 1, 2]``` which are the correct coefficients for our equation.
 
-So CHEB outputs ```2H + O => H2O```.
+So CHEB outputs ```4H + O2 => 2H2O```.
