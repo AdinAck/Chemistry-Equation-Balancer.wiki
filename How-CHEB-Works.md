@@ -43,6 +43,6 @@ How can we find this vector? By calculating the **nullspace** of the matrix.
 
 Luckily for me, sympy has a handy ```.nullspace()``` method which I used.
 
-This outputs [2, 1, 1] which are the correct coefficients for our equation.
+This outputs ```[2, 1, 1]``` which are the correct coefficients for our equation.
 
 So CHEB outputs ```2H + O => H2O```.
