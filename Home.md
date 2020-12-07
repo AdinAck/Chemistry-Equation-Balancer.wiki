@@ -12,7 +12,7 @@ CHEB then creates the following equations:
 x = 2z
 2y = z
 ```
-It makes these equations for each element on the left side of the equation.
+It makes these equations for each element on the left side of the balancing equation.
 
 It gets the numbers from the quantity of each element being multiplied by each coefficient.
 
