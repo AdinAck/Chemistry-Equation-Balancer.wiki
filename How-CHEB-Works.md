@@ -26,7 +26,7 @@ So ```x = 2z``` comes from the fact that ```x``` is being multiplied to only 1 `
 Since these equations are linear, they make planes in a 3D coordinate system.
 
 Let's graph them.
-![](https://github.com/AdinAck/Wiki-Images/blob/main/CHEB/planes%20no%20vector.png?raw=true)
+![](https://drive.google.com/file/d/1lAZVcFtxanXVwaCOoZ9F-wsb_2I1rwaM/view?usp=sharing)
 Now typically when given a set of linear equations, the first thing you would think of is to use a matrix to find the solution.
 
 But as we can see from this graph... there are infinite solutions. Of course, we could have known that had we calculated the determinant of our matrix, and realized that it was 0.
